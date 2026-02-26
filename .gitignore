@@ -1,0 +1,15 @@
+# Secrets — never commit
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit component cache
+.streamlit/cache/
+
+# macOS
+.DS_Store
